@@ -1,7 +1,7 @@
 # JPDB Data Model and Data Retrieval Library Design
 
 ## Overview
-The goal of this project is to create a flexible database of Japanese kanji and vocabulary which can be used to support learning applications for various language learners. While a long term goal is to maintain rich information like audio files for pronunciations, relevant images, or kanji stroke order, in the first phase we will focus on storing only high priority and technically simple data, primarily definitions, kana, and JLTB level. We also plan to store state for users so that they can curate lists of kanji or vocab that are relevant to their interests or concerns.
+The goal of this project is to create a flexible database of Japanese kanji and vocabulary which can be used to support learning applications for various language learners. While a long term goal is to maintain rich information like audio files for pronunciations, relevant images, or kanji stroke order, in the first phase we will focus on storing only high priority and technically simple data, primarily definitions, kana, and JLPT level. We also plan to store state for users so that they can curate lists of kanji or vocab that are relevant to their interests or concerns.
 
 On top of this database, we also aim to provide a data retrieval library which will make it simple to either perform lookups of individual kanji or vocab, or by retrieving lists curated either by the user, or by the database admins
 
