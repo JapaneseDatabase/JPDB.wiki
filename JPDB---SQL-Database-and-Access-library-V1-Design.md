@@ -88,6 +88,7 @@ remove_tag(vocab, tag_id, user_id = "admin")
 
 ### Search API
 <pre><code> 
+get_tags_for_user(user_id)
 get_kanji_with_tag(tag_id, user_id = "admin")
 get_vocab_with_tag(tag_id, user_id = "admin")
 get_kanji(kanji)
@@ -199,6 +200,14 @@ WHERE
 </code></pre>
 
 ### Search
+#### Get Tags for User
+<pre><code>
+SELECT DISTINCT tag_id
+FROM tag
+WHERE
+	tag.username = ...
+</code></pre>
+
 #### Get Kanji with Tag
 <pre><code>
 SELECT *
