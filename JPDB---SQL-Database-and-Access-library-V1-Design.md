@@ -318,8 +318,7 @@ WHERE
 	* Links to audio files demonstrating term pronunciation 
 	* Alternate kana/pronunciation of terms across various regions/dialects
 2. Add Radicals as a third data type stored in the database
-3. Add linking between related Kanji and Vocab (e.g. when a user looks at the example words using a Kanji, we may want to provide additional information like definition and kana)
-4. Build more robust searching capabilities. Currently the only planned search functionality is through tags or providing the exact Kanji or vocab term. It would be ideal to be able to provide partial or nearly correct information on any of the Kanji, kana, or definition, and pull up all relevant results
-5. Add user proficiency tracking in such a way that automated strategies like SRS can be implemented to maximize retention
+3. Build more robust searching capabilities. Currently the only planned search functionality is through tags or providing the exact Kanji or vocab term. It would be ideal to be able to provide partial or nearly correct information on any of the Kanji, kana, or definition, and pull up all relevant results
+4. Add user proficiency tracking in such a way that automated strategies like SRS can be implemented to maximize retention
 ### Tech Backlog
 1. Implement caching (consider [Guava](https://github.com/google/guava))  for SQL queries to manage latency
