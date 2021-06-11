@@ -104,6 +104,11 @@ get_vocab(vocab)
 ## Data Model
 
 ![enter image description here](https://i.imgur.com/Rm60H04.png)
+Some changes were made to the datamodel, but the original image file were lost. Changes are detailed here
+1. The username field in the User table should not be duplicated, it should only be the primary key of that table.
+2. Foreign keys are incorrectly labeled. We will not use foreign keys in this data model.
+3. The Tag table should have a "term_type" text field to indicate whether a term is kanji or vocab.
+4. SQLite doesn't use varchar. All uses should be replaced with the Text type
 
 ## SQL Query Design
 ### Kanji Edit
