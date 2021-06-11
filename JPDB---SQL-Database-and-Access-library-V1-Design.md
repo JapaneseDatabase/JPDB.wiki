@@ -36,6 +36,7 @@ On top of this database, we also aim to provide a data retrieval library which w
 6. It should be possible to retrieve a Kanji or Vocab term from the database by searching for the exact Kanji or Vocab term (e.g. to retrieve all information in the DB about the Kanji "間", you could search "間")
 7. It should be possible to retrieve a list of Kanji or Vocab from the database by providing a global or personal tag, and getting back all terms marked with that tag.
 8. It should be possible to retrieve a list of Kanji by searching a particular JLPT level
+9. It should be possible to retrieve all tags for a single user
 
 ## Library API Design
 
