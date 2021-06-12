@@ -28,7 +28,7 @@
 		prim_eng_def TEXT,
 		alt_eng_defs TEXT,
 		ex_words TEXT,
-		jlpt_lvl INTEGER,
+		jlpt_lvl TEXT,
 		ex_lit_sent TEXT,
 		ex_fig_sent TEXT
 	);
