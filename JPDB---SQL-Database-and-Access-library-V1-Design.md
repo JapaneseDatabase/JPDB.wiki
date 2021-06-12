@@ -146,7 +146,7 @@ WHERE enc_char IN (..., ..., ...)
 ### Vocab Edit
 #### Add Vocab
 <pre><code>
-INSERT INTO vocab (enc_term, pros, kunyomi_pros, prim_eng_def, alt_eng_defs, comp_kanji, part_of_speech, transitivity, ex_lit_sent, ex_fig_sent)
+INSERT INTO vocab (enc_term, pros, prim_eng_def, alt_eng_defs, comp_kanji, part_of_speech, transitivity, ex_lit_sent, ex_fig_sent)
 VALUES 
 	(...),
 	(...),
