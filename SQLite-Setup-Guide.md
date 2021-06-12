@@ -11,7 +11,7 @@
 
 ## Create Databases
 
-1. Start up sqlite3 from the command line with the command <code>sqlite3</code>
+1. Start up sqlite3 from the command line with the command <code>sqlite3 jp.db</code>
 2. Create the users table 
 	<pre><code>
 	CREATE TABLE users (
