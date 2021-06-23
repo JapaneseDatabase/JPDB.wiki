@@ -30,7 +30,9 @@
 		ex_words TEXT,
 		jlpt_lvl TEXT,
 		ex_lit_sent TEXT,
-		ex_fig_sent TEXT
+		ex_fig_sent TEXT,
+		is_irreg INTEGER,
+		irreg_descrip TEXT
 	);
 	</code></pre>
 4. Create the vocab table 
@@ -45,7 +47,9 @@
 		part_of_speech TEXT,
 		transitivity TEXT,
 		ex_lit_sent TEXT,
-		ex_fig_sent TEXT
+		ex_fig_sent TEXT,
+		is_irreg INTEGER,
+		irreg_descrip TEXT
 	);
 	</code></pre>
 5. Create the tags table
